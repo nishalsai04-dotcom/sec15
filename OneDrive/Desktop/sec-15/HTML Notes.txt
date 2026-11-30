@@ -1,0 +1,197 @@
+HTML is a web development programming used to create static websites 
+They build websited using differnt types of tags
+EX: youtube,crickbuzz and kluerp
+The Structure of HTML program :
+HTML program is a collection different tags 
+Every tag must have open and closed tags 
+EX : 
+<html>....open tag
+</html>......this is closed tags 
+<head>
+</head>
+
+Structure of HTML program:
+<!Doctype>
+<html>
+<title>
+</title>
+
+<body>
+-----------------
+-------------------//information 
+</body>
+</html>
+
+// indicates the close of that tags 
+Various tags used in web development:
+Heading Tags:
+<h1></h1>
+<h2></h2>
+<h3></h3>
+<h4></h4>
+<h5></h5>
+<h6></h6>
+
+<h1> Full stack web development </h1>// this is the main Heading
+<h2> hello</h2> this is for some what small heading 
+<h3> hello</h3> this heading is smaller than h2 like this all 6 heading tags decrease the size of text
+
+Paragraph tag:
+<p></p>
+<p> my name is Nishal </p>
+
+Break tag:
+<br> break tag or self ended tag means it doesnot have end slash tag 
+it is used to break the line and write it in another line 
+<p> hello my name is Sai Nishal<br> i am firt year student at kl university </p>
+
+write an HTML program to display an employee table with the following details :
+emdid 
+empname 
+empsalary
+empimage
+edit 
+delete
+
+//Tags required to solve this question 
+<table> used to create a table
+<tr>used to create a table row inside the table
+<td> used to insert data in table
+<th>used to insert heading data in table
+
+//text align is used to move the text to center ,right,left.
+image tag:
+After creating the folder, place an image into the folder.
+How to display an image in our web page?
+<img src="(image name)" alt="not found", width="50ppx", height="50ppx">
+()
+https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css
+
+What is css?
+"Cascading Style Sheets."-used to beutify the HTML pages
+How many ways we can apply CSS to a HTML document?
+1.inline CSS
+2.Internal CSS
+3.External CSS,
+and for every type allow us to apply various ways to arrange element in web page:
+1.CSS to a tag
+2.CSS to an ID 
+3.CSS TO A class
+
+What is the purpose of abbr tag in HTML?
+Abbr tag stands for Abbrevation tag.
+Syntax:
+example:
+<p><abbr title="Hyper Text Markup Language">HTML</abbr></p>
+   <P><abbr title="Cascading Style Sheets">CSS</abbr></P>
+   <p><abbr title="Java Script">JS</abbr></p>
+                      [or]
+<p><abbr title="Hyper Text Markup Language">HTML</abbr></p>
+   <abbr title="Cascading Style Sheets">CSS</abbr><br> <br>
+   <abbr title="Java Script">JS</abbr>
+   =============================================================
+What are various kinds of tags used ?
+<h3>Example for a Strike tag</h3>
+   <p><s>This is a Striked text</s></p>
+   <strike>This is a striked text</strike><br> <br>
+   <u>This is an underlined text</u><br> </br>
+   <strong>This is a strong text</strong><br> </br>
+   <b>This is a Bold text</b><br> </br>
+
+   <p>I want to write chemical formula for Water: <b>H<sub>2</sub>0</b></p>
+   <p>What is the value of 5<sup>2</sup>?</p>
+   =====================================================================
+Forms in HTML:
+Forms used to create Login and Registration pages ect.....
+
+<label>Enter your name</label>:
+<input type="text">
+<label>Enter your password</label>
+<input type="Password">
+
+<button>click me</button> (or)
+<input type="button">
+   ======================================================================
+Flex and Grid in CSS:
+Flex is a CSS layout used to place the HTML elements in Flexible positions in web page.
+ex: place html elements in left and right (or) place the html elements on the top or bottom of the web page.
+properties:
+*display:flex;
+*flex-direction:left, right, reverse-right and reverse-left.
+*Justify-content: space around, space between, center.
+*flex-wrap: np wrap, wrap.reverse wrap.
+^^^^EXAMPLE doc::
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: flex;
+            gap: 10px;
+            flex-direction: row-reverse;
+        }
+        .container div{
+            width: 100px;
+            height: 100px;
+            background-color: blanchedalmond;
+            display: flex;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center; background-color: aquamarine;">This is an example for Flex properties</h1>
+    <div class="container">
+        <div>Box1</div>
+        <div>Box2</div>
+        <div>Box3</div>
+    </div>
+
+</body>
+</html>
+    ========================================================================================
+Grid in CSS?    
+Grid is a layout used to arrange html elements in aproper position by using the Flex. 
+properties:
+*grid-template-rows
+*grid-template-columns
+*grid row
+*grid colums 
+    ========================================================================================
+GIT: 
+Global Information Tracker.
+GIT is a distributed version control system, GITHUB is a software used to store, retrive, process, exchange information.
+ step 1: Download and install GIT into your system
+ step 2: Check the GIT version after successful installation
+            (To check the version : //First, open command prompt[win + R]. In the command prompt, use the command git --version. )
+ step 3: Create a folder with the name Data.  
+         *Open that folder with VS code.
+         *In VS code, open the terminal.
+         *Make sure your terminal in the CMD Mode or not.
+         *List of commands used to transfer the Data from the Local system to the Remote system.
+         *Create a Repo.Repo means a folder
+         we have 2 kinds of Repo are there:
+         1.Local Repo
+         2.Remote Repo
+         *List of the commands used in the Terminal:
+         1. git init (after using this command a .md file is created in LocalRepo, sometimes this file may hidden mode, Kindly unlock that hidden mode to visible the .Md file)
+         2. git config --global user.name"username"( what you have given at the time of GITlab account creation)
+------------------------------------------------------------------
+Git Notes:
+in the terminal;
+
+1.git init
+2.git config --global user.name"nishalsai04-dotcom"
+3.git config --global user.email"nishalsai04@gmail.com"
+4.git remote add origin HTTPLINK paste here    
+          after create 2 html files
+5.git add .
+6.git commit -m "first commit"
+7.git push -u origin master or main
+
+
+ 
+
+                            

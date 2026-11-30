@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .details{
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: flex-end;
+      gap: 30px;
+      
+    }
+    .set{
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      justify-content: flex-start;
+    }
+    .next{
+      display: flex;
+      flex-direction: row;
+      gap: 5px;
+      justify-content: flex-end;
+      align-items: center;
+    }
+  </style>
+</head>
+<body>
+  <h2 style="text-align: center; background-color: rgb(29, 144, 223);">Faculty Timetable</h2>
+  <hr style="border: none; height:2px; background-color: rgb(125, 153, 198);">
+  <div class="details">
+  <div><label style="text-align:center; color: rgb(6, 2, 0);"><b>Academicyear</b></label></div>
+  <div><label style="text-align:center; color: rgb(6, 2, 0);"><b>Semesterid</b></label></div>
+  </div>
+  <div class="set">
+  <div><select your name="year" required>
+            <option value="">Select Academic Year</option>
+            <option value="2026-2027">2026-2027</option>
+            <option value="2025-2026">2025-2026</option>
+            <option value="2024-2025">2024-2025</option>
+            <option value="2023-2024">2023-2024</option>
+            <option value="2022-2023">2022-2023</option>
+            <option value="2021-2022">2021-2022</option>
+        </select>
+          <select your name="text" required>
+            <option value="">Select Semester</option>
+            <option value="Odd Sem">Odd Sem</option>
+            <option value="Even Sem">Even Sem</option>
+            <option value="Summer Term">Summer Term</option>
+            <option value="Term3">Term3</option>
+        </select></div>
+        <div class="next">
+  <div><button style="background-color: rgb(29, 144, 223);">Search</button></div>
+  <div><button style="background-color: white;">Reset</button></div>
+  </div>
+  </div><br></br>
+  <hr style="border: none; height:2px; background-color: rgb(156, 163, 175);">
+  <h2 style="background-color: rgb(29, 144, 223); text-align: center;">Academic Timetable</h2>
+  <hr style="border: none; height:2px; background-color: rgb(125, 153, 198);">
+  <p>Showing <b>1-5</b> of <b>5</b> items.</p>
+  <table border="1" cellpadding="10" cellspacing="0" style="text-align: center;">
+  <tr style="background-color: rgb(29, 144, 223);">
+      <th>Oday</th>
+      <th>1</th>
+      <th>2</th>
+      <th>3</th>
+      <th>4</th>
+      <th>5</th>
+      <th>6</th>
+      <th>7</th>
+      <th>8</th>
+      <th>9</th>
+      <th>10</th>
+      <th>11</th>
+      <th>12</th>
+      <th>13</th>
+      <th>14</th>
+      <th>15</th>
+      <th>16</th>
+      <th>17</th>
+      <th>18</th>
+      <th>19</th>
+      <th>20</th>
+    </tr>
+    <tr style="background-color: rgb(246, 248, 250);">
+      <td>Mon</td>
+      <td>-</td>
+      <td>-</td>
+      <td>26SC1204E-L-S15<br>MA-RoomNo-C009</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>Tue</td>
+      <td>-</td>
+      <td>-</td>
+      <td>26SC1204E-L-S15<br>MA-RoomNo-C009</td>
+      <td>26SC1204E-L-S15<br>MA-RoomNo-C009</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td  style="background-color: rgb(246, 248, 250);">Thu</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>26SC1204E-P-S15<br>A-RoomNo-F607</td>
+      <td>26SC1204E-P-S15<br>A-RoomNo-F607</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>Fri</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>26SC1204E-P-S15<br>A-RoomNo-F406</td>
+      <td>26SC1204E-P-S15<br>A-RoomNo-F406</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td  style="background-color: rgb(246, 248, 250);">Sat</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>26SC1204E-P-S15<br>A-RoomNo-F107</td>
+      <td>26SC1204E-P-S15<br>A-RoomNo-F107</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+    </table>
+</body>
+</html>
