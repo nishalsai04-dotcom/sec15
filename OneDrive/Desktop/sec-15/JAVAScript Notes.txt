@@ -1,0 +1,45 @@
+HTML:
+   A language used to create static, non-responsive web-pages.
+CSS:
+   Used to place the Html elements in the webpage by using different kinds of properties like Flex and Grid.
+
+Java Script :
+     A language used to create a dynamic and responsive web-pages.
+ 1. How to save the JS files?
+   To save JS files we are using .js extension.
+    ex: gopi.js, nishal.js
+ 2. Where we can write the JS code?
+    We used to write js code in Vs code editor or Node js, *if you want to run any js program must install the Node js in your system*.
+ 3. To check the output of JS program we use either browser or console or Node js.
+ 4. How JS embedded in HTML?
+   We can write js code in two ways:
+   a. js code inside the Html program by using "<script></script>" Tag.
+   b. Create a js file externally and import that into htmlfile by using 
+    "<script src=external.js></script>"
+ How to read and print data in java script:
+  Document.write();
+  Document.writeln();
+   Above 2 functions are used to print the content.
+  input function : prompt();..is used to read the content.
+---------------------------------------------------------------------------------
+Variable : Named memory location.
+Datatype : Used to identify the type of data.
+What is the difference between var, let and const
+  above 3 are the keywords used to allocate memory to the variables.
+  older js version are used var and const
+  latest js version is used let and const
+-----------------------------------------
+Why we are using const : 
+   const pi= 3.14;
+     pi= pi+1;//its not accepted.
+   clg(pi);     
+------------------------------------------
+var x = 10;
+   var x = 29;..........Accepted   (old approach)   
+document.write(x);
+------------------------------------------
+let x = 10;
+   x= 20;             (latest approach, most used)
+document.write(x);
+
+   

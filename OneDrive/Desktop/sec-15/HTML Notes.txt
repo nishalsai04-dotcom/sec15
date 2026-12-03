@@ -160,6 +160,121 @@ properties:
 *grid row
 *grid colums 
     ========================================================================================
+SELECTORS :
+       
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    p {
+      color: rgb(235, 4, 4);
+    }
+
+    h1,
+    h2 {
+      color: green;
+    }
+  </style>
+
+</head>
+
+<body>
+  <h1>Example for Type selectors</h1>
+  <h2>This is chanikya</h2>
+  <p>This is another line for secetors</p>
+  <p> I am from nellore</p>
+
+
+</body>
+
+</html>
+
+************universal selectors**********
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    * {
+      color: crimson;
+    }
+  </style>
+
+</head>
+
+<body>
+  <h1>Example for universal selectors</h1>
+  <h2>This is nishal</h2>
+  <p>This is another line for secetors</p>
+  <p> I am from venkatagiri</p>
+
+
+</body>
+
+</html>
+*************id Selector****************
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    #nishal {
+      color: brown;
+    }
+
+    #sai {
+      color: blueviolet;
+    }
+  </style>
+</head>
+
+<body>
+  <h1 id="nishal">Example for id selector :</h1>
+  <h2 id="sai"> Another example for id selector</h2>
+  <select></select>
+</body>
+
+</html>
+********* class selector*************
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .chanikya {
+      color: brown;
+    }
+
+    .vishnu {
+      color: blueviolet;
+    }
+  </style>
+</head>
+
+<body>
+  <h1 class="chanikya">Example for class selector :</h1>
+  <h2 class="vishnu"> Another example for class selector</h2>
+  
+</body>
+
+</html>
+ 
+------------------------------------------------------------------
 GIT: 
 Global Information Tracker.
 GIT is a distributed version control system, GITHUB is a software used to store, retrive, process, exchange information.
@@ -178,7 +293,7 @@ GIT is a distributed version control system, GITHUB is a software used to store,
          *List of the commands used in the Terminal:
          1. git init (after using this command a .md file is created in LocalRepo, sometimes this file may hidden mode, Kindly unlock that hidden mode to visible the .Md file)
          2. git config --global user.name"username"( what you have given at the time of GITlab account creation)
-------------------------------------------------------------------
+---------------------------------------------------------------------------
 Git Notes:
 in the terminal;
 
@@ -190,6 +305,19 @@ in the terminal;
 5.git add .
 6.git commit -m "first commit"
 7.git push -u origin master or main
+==============================================
+What is branch in git?
+branch is a building block.
+How to create a branch?
+git branch nameofthebranch
+..ex: git branch nishal
+How to switch from one branch to other branch?
+git checkout branchname(other branch)
+..ex: git checkout Sai
+How to merge two or more branches?
+git merge nameofthebranch
+..ex: git merge nishal(you are in branch sai)
+
 
 
  

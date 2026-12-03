@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Picture Example</title>
+</head>
+<body>
+
+    <h2>Responsive Image</h2>
+
+    <picture>
+        <source media="(max-width: 600px)"
+                srcset="mobile.jpg">
+
+        <source media="(min-width: 601px)"
+                srcset="desktop.jpg">
+
+        <img src="desktop.jpg"
+             alt="Nature Image"
+             width="400">
+    </picture>
+
+</body>
+</html>
